@@ -1,2 +1,4 @@
-FROM httpd:2.4
-COPY . /usr/local/apache2/htdocs/
+FROM alpine:latest
+COPY . /app
+CMD node /app/index.js
+EXPOSE 8880
