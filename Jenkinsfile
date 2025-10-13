@@ -2,7 +2,7 @@ pipeline {
   agent any
   environment {
     DOCKERHUB_CREDENTIALS = 'cybr-3120'
-    IMAGE_NAME = 'stajose/RD01'
+    IMAGE_NAME = 'stajose/rd01'
   }
 
   stages {
