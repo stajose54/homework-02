@@ -1,0 +1,10 @@
+version: '3.7'
+services:
+  stajosehomework02:
+    image: stajose/homework-02:latest
+    container_name: stajosehomework02
+    restart: always
+    ports:
+      - "80:80"
+    volumes:
+      - /home/appserver/homework-02/homework-02
