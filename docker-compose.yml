@@ -5,6 +5,6 @@ services:
     container_name: stajosehomework02
     restart: always
     ports:
-      - "80:80"
+      - "8880:80"
     volumes:
       - /home/appserver/homework-02/homework-02
